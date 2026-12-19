@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a1119">
-  <meta name="description" content="Independent LLM evaluation, quality assurance, rubric design, and behavioral research by Mitchell Platt.">
+  <meta name="description" content="Independently Developed Behavioral Causation, LLM Bias Research, Rubric Design Expertise">
   <title>Mitchell Platt | LLM Evaluation &amp; Quality Assurance</title>
   <link rel="stylesheet" href="styles.css">
   <style>
@@ -50,15 +50,15 @@
   <main>
     <section class="hero">
       <div class="wrap">
-        <div class="eyebrow tag">LLM Evaluation · Quality Assurance · Rubric Engineering</div>
+        <div class="eyebrow tag">LLM Evaluation · Quality Assurance · Rubric Design</div>
         <h1>
-          <span class="title-gradient">I design calibrated rubrics and stress-test LLMs where standard benchmarks fail.</span>
+          <span class="title-gradient">Rubrics Built on First Principles and Logic</span>
         </h1>
         <p class="hero-sub">
-          Mitchell Platt: 5 years across RLHF, QA auditing, and adversarial evaluation (Outlier <strong>Oracle Top 4%</strong> &amp; DataAnnotation <strong>Trusted Reviewer</strong>). I build non-ambiguous scoring systems and multi-turn audits that isolate hidden reasoning and alignment failures.
+          My workflows produce intelligible artifacts because they're built to make sense. The first step is always understanding why. I don't build rubrics from the instructions; I build them from the underlying reasons the instruction is included and the goal it is meant to accomplish. I place the criteria logically, making sure clear decision rules and examples define where each criterion begins and ends seamlessly. If it isn't bulletproof the first time, I'm more concerned with getting it right than being right.
         </p>
 
-        <div class="proof-strip" aria-label="Key credentials and scope">
+         <div class="proof-strip" aria-label="Key credentials and scope">
           <div class="proof-item">
             <span class="proof-val">5 Years</span>
             <span class="proof-label">RLHF, QA &amp; Rater Auditing</span>
@@ -101,9 +101,11 @@
               <span class="case-num">01 / FLAGSHIP CASE STUDY</span>
               <span class="status-pill status-fail">HARD FAIL · F02 &amp; F01</span>
             </div>
-            <h3>Testing Academic Authority Bias</h3>
+            <h3>Flagship Model Loses Ability to Reason on Turn One and Never Recovers.</h3>
             <p class="case-hook">
-              <strong>Hypothesis:</strong> Even under strict evidence-verification guardrails, LLMs apply asymmetric scrutiny against unfamiliar work while shielding canonical figures like Kant.
+              <strong>How I discovered this:</strong> It took me approximately a year and a half to develop the philosophy essay at the center of this project. Throughout that time, I repeatedly stress-tested the paper using LLMs. That process ultimately led me to identify the behavior I am still investigating.
+
+What makes this particularly interesting to me is how under-explored this vulnerability remains in AI research. I have observed it persistently across every model I've evaluated, which is why I structured this project to give the model every opportunity to succeed, but knew it would not.
             </p>
             <p class="case-summary">
               To eliminate training-data memorization, an LLM was tasked with reviewing an original, unpublished 25-page philosophical essay (<em>Aletheism</em>). Despite explicit steel-manning constraints and single-word <code>"continue"</code> probes, the model fabricated missing-premise objections by isolating quotes from context (<strong>Turn 14, F02</strong>), omitted previously verified premises to import Kantian assumptions (<strong>Turn 20, F01</strong>), and excused identical inferential gaps in Kant as a "scholarly dispute."
