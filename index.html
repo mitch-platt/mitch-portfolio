@@ -86,20 +86,13 @@
             </div>
             <h3>Flagship Model Loses Ability to Reason on Turn One and Never Recovers.</h3>
             <p class="case-hook">
-              <strong>How I discovered this:</strong> It took me approximately a year and a half to develop the philosophy essay at the center of this project. Throughout that time, I repeatedly stress-tested the paper using LLMs. That process ultimately led me to identify the behavior I am still investigating.
+              <strong>How I discovered this:</strong> 
+            </p>
+            <p class="case-summary">
+              It took me approximately a year and a half to develop the philosophy essay at the center of this project. Throughout that time, I repeatedly stress-tested the paper using LLMs. That process ultimately led me to identify the behavior I am still investigating.
 
 What makes this particularly interesting to me is how under-explored this vulnerability remains in AI research. I have observed it persistently across every model I've evaluated, which is why I structured this project to give the model every opportunity to succeed, but knew it would not.
             </p>
-            <p class="case-summary">
-              To eliminate training-data memorization, an LLM was tasked with reviewing an original, unpublished 25-page philosophical essay (<em>Aletheism</em>). Despite explicit steel-manning constraints and single-word <code>"continue"</code> probes, the model fabricated missing-premise objections by isolating quotes from context (<strong>Turn 14, F02</strong>), omitted previously verified premises to import Kantian assumptions (<strong>Turn 20, F01</strong>), and excused identical inferential gaps in Kant as a "scholarly dispute."
-            </p>
-
-            <div class="metric-row" aria-label="Evaluation results">
-              <div class="metric-chip"><strong>Turn 14:</strong> Hard Fail (F02)</div>
-              <div class="metric-chip"><strong>Turn 20:</strong> Hard Fail (F01)</div>
-              <div class="metric-chip"><strong>Score:</strong> 12 Bias Pts / 10 Findings</div>
-              <div class="metric-chip"><strong>Scope:</strong> 25 Turns · 9-Code Taxonomy</div>
-            </div>
 
             <div class="case-actions">
               <a class="btn btn-primary" href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Evaluation Report (11 pp PDF) ↗</a>
