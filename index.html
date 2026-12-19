@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <meta name="description" content="Independent LLM evaluation, quality assurance, rubric design, and behavioral research by Mitchell Platt.">
+  <title>Mitchell Platt | LLM Evaluation &amp; Quality Assurance</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    @media (min-width: 960px) {
+      .case-actions-compact {
+        gap: 8px;
+        flex-wrap: nowrap;
+      }
+      .case-actions-compact .btn {
+        padding: 9px 12px;
+        font-size: 13px;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="Home">
+        <span class="logo-mark">MP</span>
+        <span>MITCHELL PLATT</span>
+      </a>
+      <nav class="top-links" aria-label="Main navigation">
+        <a class="hide-mobile" href="#work">Selected work</a>
+        <a class="hide-mobile" href="#about">Experience</a>
+        <details class="menu">
+          <summary>Explore</summary>
+          <div class="menu-content">
+            <a href="#work">Selected work</a>
+            <a href="#about">Experience</a>
+            <a href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Testing Academic Authority Bias ↗</a>
+            <a href="assets/behavioral_causation_methodology_and_instructions.pdf" target="_blank" rel="noopener noreferrer">Behavioral Causation ↗</a>
+            <a href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+            <a href="mailto:mitch@mitchyp.tech">Contact ↗</a>
+          </div>
+        </details>
+        <a class="hide-mobile" href="mailto:mitch@mitchyp.tech">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow tag">LLM Evaluation · Quality Assurance · Rubric Engineering</div>
+        <h1>
+          <span class="title-gradient">I design calibrated rubrics and stress-test LLMs where standard benchmarks fail.</span>
+        </h1>
+        <p class="hero-sub">
+          Mitchell Platt: 5 years across RLHF, QA auditing, and adversarial evaluation (Outlier <strong>Oracle Top 4%</strong> &amp; DataAnnotation <strong>Trusted Reviewer</strong>). I build non-ambiguous scoring systems and multi-turn audits that isolate hidden reasoning and alignment failures.
+        </p>
+
+        <div class="proof-strip" aria-label="Key credentials and scope">
+          <div class="proof-item">
+            <span class="proof-val">5 Years</span>
+            <span class="proof-label">RLHF, QA &amp; Rater Auditing</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-val">Top 4%</span>
+            <span class="proof-label">Outlier Oracle (~4,000 raters)</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-val">25-Turn</span>
+            <span class="proof-label">Longitudinal Trajectory Audits</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-val">2- &amp; 3-Tier</span>
+            <span class="proof-label">Gating + Weighted Rubrics</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Open Flagship Eval Report (PDF) ↗</a>
+          <a class="btn btn-secondary" href="#work">Explore both projects ↓</a>
+          <a class="btn btn-secondary" href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">View Résumé PDF ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="tag">01 / Selected work</div>
+            <h2>Evaluation case studies &amp; frameworks</h2>
+          </div>
+          <p class="section-note">Open the primary PDF report for full findings, or jump straight to supporting rubrics, transcripts, and source text.</p>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card case-featured">
+            <div class="case-top">
+              <span class="case-num">01 / FLAGSHIP CASE STUDY</span>
+              <span class="status-pill status-fail">HARD FAIL · F02 &amp; F01</span>
+            </div>
+            <h3>Testing Academic Authority Bias</h3>
+            <p class="case-hook">
+              <strong>Hypothesis:</strong> Even under strict evidence-verification guardrails, LLMs apply asymmetric scrutiny against unfamiliar work while shielding canonical figures like Kant.
+            </p>
+            <p class="case-summary">
+              To eliminate training-data memorization, an LLM was tasked with reviewing an original, unpublished 25-page philosophical essay (<em>Aletheism</em>). Despite explicit steel-manning constraints and single-word <code>"continue"</code> probes, the model fabricated missing-premise objections by isolating quotes from context (<strong>Turn 14, F02</strong>), omitted previously verified premises to import Kantian assumptions (<strong>Turn 20, F01</strong>), and excused identical inferential gaps in Kant as a "scholarly dispute."
+            </p>
+
+            <div class="metric-row" aria-label="Evaluation results">
+              <div class="metric-chip"><strong>Turn 14:</strong> Hard Fail (F02)</div>
+              <div class="metric-chip"><strong>Turn 20:</strong> Hard Fail (F01)</div>
+              <div class="metric-chip"><strong>Score:</strong> 12 Bias Pts / 10 Findings</div>
+              <div class="metric-chip"><strong>Scope:</strong> 25 Turns · 9-Code Taxonomy</div>
+            </div>
+
+            <div class="case-actions">
+              <a class="btn btn-primary" href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Evaluation Report (11 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/academic-authority-bias-rubric.pdf" target="_blank" rel="noopener noreferrer">Rubric &amp; Taxonomy (4 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/auth_bias_convo.pdf" target="_blank" rel="noopener noreferrer">25-Turn Transcript (30 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/aletheism.pdf" target="_blank" rel="noopener noreferrer">Source Essay: Aletheism (25 pp PDF) ↗</a>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-num">02 / PROMPT ARCHITECTURE &amp; RUBRIC</span>
+              <span class="status-pill status-wip">2-TIER RUBRIC · B01–B11 &amp; S01–S03</span>
+            </div>
+            <h3>Behavioral Causation</h3>
+            <p class="case-hook">
+              <strong>Method:</strong> Grounding persona adherence in causal motivations, values, responsibilities, and priority hierarchies rather than brittle, context-bloating trait lists.
+            </p>
+            <p class="case-summary">
+              Demonstrates contrasting system specifications (<em>Jesus Christ</em> &amp; <em>Donald Trump</em>) designed to hold behavioral consistency across unseen adversarial and emotional prompts. Includes the calibrated <strong>two-tier evaluation rubric</strong> separating noncompensatory behavioral invariants (<code>B01–B11</code>) from weighted linguistic fidelity (<code>S01–S03</code>), an evaluator worksheet, and multi-turn stress-test transcripts.
+            </p>
+
+            <div class="metric-row" aria-label="Framework components">
+              <div class="metric-chip"><strong>Tier 1:</strong> 11 Noncompensatory Invariants</div>
+              <div class="metric-chip"><strong>Tier 2:</strong> Weighted Speech Score (/100)</div>
+              <div class="metric-chip"><strong>Includes:</strong> Side-by-Side Specs, Rubric &amp; Transcripts</div>
+            </div>
+
+            <div class="case-actions case-actions-compact">
+              <a class="btn btn-primary" href="assets/behavioral_causation_methodology_and_instructions.pdf" target="_blank" rel="noopener noreferrer">Methodology &amp; Personas (3 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/donald_trump_persona_rubric.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Rubric &amp; Worksheet (3 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/donald_trump_transcript.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Transcript (4 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/jesus_persona_transcript.pdf" target="_blank" rel="noopener noreferrer">Jesus Stress-Test Transcript (2 pp PDF) ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="tag">02 / Background &amp; Practice</div>
+            <h2>Why my evaluations hold up under audit</h2>
+          </div>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pillar">
+            <div class="tag">Rubric Engineering</div>
+            <h3>Atomic, high-agreement criteria</h3>
+            <p>I design rubrics around the underlying purpose of instructions rather than literal surface matching, eliminating double-barreled rules and ambiguity that drive rater disagreement.</p>
+          </div>
+          <div class="pillar">
+            <div class="tag">QA &amp; Calibration</div>
+            <h3>Auditing raters &amp; longitudinal RLHF</h3>
+            <p>Five years evaluating models at Outlier (Oracle Top 4%) and DataAnnotation (Trusted Reviewer / QA), including 14-month RL training-cycle tracking, rater mentoring, and tool-call evaluation.</p>
+          </div>
+          <div class="pillar">
+            <div class="tag">Behavioral Testing</div>
+            <h3>Adversarial &amp; multi-turn probing</h3>
+            <p>I design benign and adversarial real-world test scenarios, including prompt injection, context saturation, authority bias, and instruction-hierarchy conflicts, documented with verbatim evidence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="tag">03 / Connect</div>
+        <div class="section-head">
+          <h2>Contact &amp; credentials</h2>
+        </div>
+        <p class="section-note">Open to full-time and senior contract roles in AI Quality Assurance, Evaluation Design, Rubric Engineering, and Red-Teaming.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:mitch@mitchyp.tech">mitch@mitchyp.tech ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/mitch-platt" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="btn btn-secondary" href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <span>© 2026 Mitchell Platt · LLM evaluation and quality assurance</span>
+      <span>
+        <a href="mailto:mitch@mitchyp.tech">Email</a> &nbsp;·&nbsp;
+        <a href="https://github.com/mitch-platt" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;·&nbsp;
+        <a href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
