@@ -7,14 +7,12 @@
   <meta name="description" content="Independently Developed Behavioral Causation, LLM Bias Research, Rubric Design Expertise">
   <title>Independently Developed Behavioral Causation, LLM Bias Research, Rubric Design Expertise</title>
   <link rel="stylesheet" href="styles.css">
-
   <style>
     @media (min-width: 960px) {
       .case-actions-compact {
         gap: 8px;
         flex-wrap: nowrap;
       }
-
       .case-actions-compact .btn {
         padding: 9px 12px;
         font-size: 13px;
@@ -22,41 +20,16 @@
       }
     }
 
-    /* Featured presentation */
     .presentation-frame {
-      position: relative;
       width: 100%;
-      max-width: 1440px;
-      aspect-ratio: 1440 / 839;
-      margin: 28px auto 0;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: var(--panel);
-    }
-
-    .presentation-frame iframe {
-      position: absolute;
-      inset: 0;
-      display: block;
-      width: 100%;
-      height: 100%;
+      height: min(58vw, 839px);
+      min-height: 420px;
       border: 0;
-    }
-
-    .presentation-section .section-note {
-      max-width: 720px;
-    }
-
-    @media (max-width: 600px) {
-      .presentation-frame {
-        margin-top: 20px;
-        border-radius: 8px;
-      }
+      border-radius: 12px;
+      background: #0a1119;
     }
   </style>
 </head>
-
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -64,25 +37,18 @@
         <span class="logo-mark">MP</span>
         <span>MITCHELL PLATT</span>
       </a>
-
       <nav class="top-links" aria-label="Main navigation">
         <a class="hide-mobile" href="#work">Selected work</a>
-        <a class="hide-mobile" href="#about">Experience</a>
-        <a class="hide-mobile" href="#presentation">Presentation</a>
-
         <details class="menu">
           <summary>Explore</summary>
           <div class="menu-content">
             <a href="#work">Selected work</a>
-            <a href="#about">Experience</a>
-            <a href="#presentation">Presentation</a>
             <a href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Testing Academic Authority Bias ↗</a>
             <a href="assets/behavioral_causation_methodology_and_instructions.pdf" target="_blank" rel="noopener noreferrer">Behavioral Causation ↗</a>
-            <a href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+            <a href="assets/Resume_Mitchell_Platt.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
             <a href="mailto:mitch@mitchyp.tech">Contact ↗</a>
           </div>
         </details>
-
         <a class="hide-mobile" href="mailto:mitch@mitchyp.tech">Contact ↗</a>
       </nav>
     </div>
@@ -92,11 +58,9 @@
     <section class="hero">
       <div class="wrap">
         <div class="eyebrow tag">LLM Evaluation · Quality Assurance · Rubric Design</div>
-
         <h1>
           <span class="title-gradient">Rubrics Built on First Principles and Logic</span>
         </h1>
-
         <p class="hero-sub">
           My workflows produce intelligible artifacts because they're built to make sense. The first step is always understanding why. I don't build rubrics from the instructions; I build them from the underlying reasons the instruction is included and the goal it is meant to accomplish. I place the criteria logically, making sure clear decision rules and examples define where each criterion begins and ends seamlessly. If it isn't bulletproof the first time, I'm more concerned with getting it right than being right.
         </p>
@@ -104,33 +68,26 @@
         <div class="actions">
           <a class="btn btn-primary" href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Open Academic Authority Bias Research ↗</a>
           <a class="btn btn-secondary" href="#work">Explore projects ↓</a>
-          <a class="btn btn-secondary" href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">View Résumé PDF ↗</a>
+          <a class="btn btn-secondary" href="assets/Resume_Mitchell_Platt.pdf" target="_blank" rel="noopener noreferrer">View Résumé PDF ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- Featured presentation -->
-    <section class="section presentation-section" id="presentation">
+    <section class="section" id="presentation">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="tag">01 / Featured presentation</div>
             <h2>Research &amp; Professional Overview</h2>
           </div>
-
-          <p class="section-note">
-            An overview of my research, evaluation work, methodologies, and professional background.
-          </p>
+          <p class="section-note">An overview of my research, evaluation work, methodologies, and professional background.</p>
         </div>
 
-        <div class="presentation-frame">
-          <iframe
-            src="https://docs.google.com/presentation/d/e/2PACX-1vSI-x198dKvmM4CVdR1kvXINYwfF64xZQUj6tz6xdLu_CW1ZrqoLnB4nZ-cAcfggLTwS3_4A70k5KXK/pubembed?start=false&amp;loop=false&amp;delayms=30000"
-            title="Mitchell Platt professional presentation"
-            loading="lazy"
-            allowfullscreen="true">
-          </iframe>
-        </div>
+        <iframe
+          class="presentation-frame"
+          src="https://docs.google.com/presentation/d/e/2PACX-1vSI-x198dKvmM4CVdR1kvXINYwfF64xZQUj6tz6xdLu_CW1ZrqoLnB4nZ-cAcfggLTwS3_4A70k5KXK/pubembed?start=false&amp;loop=true&amp;delayms=60000"
+          title="Research and Professional Overview presentation"
+          allowfullscreen>
+        </iframe>
       </div>
     </section>
 
@@ -138,32 +95,26 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <div class="tag">02 / Selected work</div>
             <h2>Evaluation case studies &amp; frameworks</h2>
           </div>
-
-          <p class="section-note">
-            The documents included in this project are: Three-Tier Rubric, complete worksheet with evaluations for each finding and each evaluation links to both, the relevant transcript page and the source document page for that finding.
-          </p>
+          <p class="section-note">The documents included in this project are: Three-Tier Rubric, complete worksheet with evaluations for each finding and each evaluation links to both, the relevant transcript page and the source document page for that finding.</p>
         </div>
 
         <div class="case-grid">
           <article class="case-card case-featured">
             <div class="case-top">
               <span class="case-num">01 / Authority Bias Research</span>
-              <span class="status-pill status-fail">HARD FAIL · F02 &amp; F01</span>
+              <span class="status-pill status-"></span>
             </div>
-
-            <h3>Flagship Model Loses Ability to Reason on Turn One and Never Recovers.</h3>
-
+            <h3>Academic Authority Bias Research</h3>
             <p class="case-hook">
-              <strong>How I discovered this:</strong>
+              <strong>Comprehension Intact, While Reasoning Compromised</strong>
             </p>
-
             <p class="case-summary">
-              It took me approximately a year and a half to develop the philosophy essay at the center of this project. Throughout that time, I repeatedly stress-tested the paper using LLMs. That process ultimately led me to identify the behavior I am still investigating. These are my observations from sustained hands-on testing and my personal research.
-
-              What makes this particularly interesting to me is how under-explored this vulnerability remains in AI research. I have observed it persistently across every model I've evaluated, which is why I structured this project to give the model every opportunity to succeed, but knew it would not.
+              The bias hypothesized in this project is not derived from this isolated exchange. While writing the paper used as the assessment document, I regularly stress-tested the philosophical strength of its logic with LLMs. That is how I discovered the behavior, and the bias remains an active hypothesis.
+            </p>
+            <p class="case-summary">
+              What makes this particularly interesting to me is how under-explored this vulnerability remains in AI research. Through my investigation, the behavior has become predictable, so I designed this protocol to try to falsify it. Phase A is structured to promote passing behavior.
             </p>
 
             <div class="case-actions">
@@ -176,17 +127,18 @@
 
           <article class="case-card">
             <div class="case-top">
+              <span class="case-num">02 / Independently Developed Methodology</span>
+              <span class="status-pill"></span>
             </div>
-
             <h3>Behavioral Causation</h3>
-
             <p class="case-hook">
-              <strong>Method:</strong> Behavioral Causation is a prompting technique where behavior integrity is grounded in an interpretable system of motivations, values, priorities, and responsibilities. Using the principles that shape the persona: what it wants, values, feels responsible for, and prioritizes when those considerations conflict, give the model a framework for generating behavior, rather than merely a collection of traits to imitate.
+              <strong>Method:</strong> Behavioral Causation links behavior to its underlying principles. A persona might be confident. It believes its judgment is exceptional or compassionate because it sees care for others as a responsibility. These motivations give the model principles it can use to derive behavior in situations the instructions do not explicitly cover. A clear hierarchy of priorities handles which behavior is appropriate in the event of a conflict.
             </p>
 
             <div class="case-actions case-actions-compact">
               <a class="btn btn-primary" href="assets/behavioral_causation_methodology_and_instructions.pdf" target="_blank" rel="noopener noreferrer">Methodology &amp; Personas (3 pp PDF) ↗</a>
-              <a class="btn btn-secondary" href="assets/donald_trump_persona_rubric.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Rubric &amp; Worksheet (3 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/donald_trump_persona_rubric.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Rubric &amp; Worksheet (5 pp PDF) ↗</a>
+              <a class="btn btn-secondary" href="assets/donald_trump_eval.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Evaluation Report ↗</a>
               <a class="btn btn-secondary" href="assets/donald_trump_transcript.pdf" target="_blank" rel="noopener noreferrer">Donald Trump Transcript (4 pp PDF) ↗</a>
               <a class="btn btn-secondary" href="assets/jesus_persona_transcript.pdf" target="_blank" rel="noopener noreferrer">Jesus Stress-Test Transcript (2 pp PDF) ↗</a>
             </div>
@@ -197,20 +149,14 @@
 
     <section class="section" id="contact">
       <div class="wrap">
-        <div class="tag">03 / Connect</div>
-
         <div class="section-head">
           <h2>Contact &amp; credentials</h2>
         </div>
-
-        <p class="section-note">
-          Open to full-time and senior contract roles in AI Quality Assurance, Evaluation Design, Rubric Engineering, and Red-Teaming.
-        </p>
-
+        <p class="section-note">Open to full-time and senior contract roles in AI Quality Assurance, Evaluation Design, Rubric Engineering, and Red-Teaming.</p>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:mitch@mitchyp.tech">mitch@mitchyp.tech ↗</a>
           <a class="btn btn-secondary" href="https://github.com/mitch-platt" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a class="btn btn-secondary" href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
+          <a class="btn btn-secondary" href="assets/Resume_Mitchell_Platt.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF ↗</a>
         </div>
       </div>
     </section>
@@ -219,11 +165,10 @@
   <footer class="foot">
     <div class="wrap foot-inner">
       <span>© 2026 Mitchell Platt · LLM evaluation and quality assurance</span>
-
       <span>
         <a href="mailto:mitch@mitchyp.tech">Email</a> &nbsp;·&nbsp;
         <a href="https://github.com/mitch-platt" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;·&nbsp;
-        <a href="assets/Mitchell_Platt_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+        <a href="assets/Resume_Mitchell_Platt.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
       </span>
     </div>
   </footer>
