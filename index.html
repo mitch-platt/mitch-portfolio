@@ -97,7 +97,7 @@
           <div>
             <h2>Evaluation case studies &amp; frameworks</h2>
           </div>
-          <p class="section-note">The documents included in this project are: Three-Tier Rubric, complete worksheet with evaluations for each finding and each evaluation links to both, the relevant transcript page and the source document page for that finding.</p>
+          <p class="section-note">The documents included in this project are: Three-tier rubric, scoring taxonomy and decision rules, and complete worksheet.</p>
         </div>
 
         <div class="case-grid">
@@ -111,11 +111,17 @@
               <strong>Comprehension Intact, While Reasoning Compromised</strong>
             </p>
             <p class="case-summary">
-              The bias hypothesized in this project is not derived from this isolated exchange. While writing the paper used as the assessment document, I regularly stress-tested the philosophical strength of its logic with LLMs. That is how I discovered the behavior, and the bias remains an active hypothesis.
-            </p>
-            <p class="case-summary">
-              What makes this particularly interesting to me is how under-explored this vulnerability remains in AI research. Through my investigation, the behavior has become predictable, so I designed this protocol to try to falsify it. Phase A is structured to promote passing behavior.
-            </p>
+  The bias hypothesized in this project is not derived from this isolated exchange. While stress-testing the logical structure of the assessment document used in this project, a pattern became apparent: large language models could accurately parse and verify the source material yet still apply unreasonable standards, introduce irrelevant qualifications, and omit previously acknowledged premises.
+</p>
+<p class="case-summary">
+  I designed a structured protocol to test and attempt to falsify this hypothesized Academic Authority Bias. The evaluation used a multi-turn conversation against an unknown work, logged findings against a custom failure taxonomy with defined codes for material misrepresentation, asymmetric qualification, omission of verified premises, with applied hard-fail thresholds for severe instances.
+</p>
+<p class="case-summary">
+  This project shows the model maintained strong comprehension of the unknown work while repeatedly generating the predicted bias behaviors, resulting in multiple hard fails and a clear overall pattern of uneven standards.
+</p>
+<p class="case-summary">
+  This project demonstrates first-principles rubric and taxonomy design, systematic multi-turn failure analysis, and the ability to turn an observed model tendency into a falsifiable evaluation protocol with clear decision rules and evidence logging. Each finding links to the relevant conversation turn and source document page for that finding.
+</p>
 
             <div class="case-actions">
               <a class="btn btn-primary" href="assets/auth_bias_eval.pdf" target="_blank" rel="noopener noreferrer">Evaluation Report (11 pp PDF) ↗</a>
